@@ -41,7 +41,7 @@ poetry --version
 ## Quick Start
 
 ```bash
-cd /home/lasith/Code/nethmi346/academic-manager-api
+cd /home/nethmi/Code/nethmi346/academic-manager-api
 make init
 make mysql-create
 make run
